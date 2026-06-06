@@ -1,0 +1,18 @@
+Explicación de la ruta POST /reporte:
+
+1. ¿Qué hace esta ruta?
+Esta ruta recibe datos enviados por el usuario de
+forma segura mediante el cuerpo de la solicitud 
+(req.body.mensaje) bajo el método HTTP POST. 
+Al procesarlos, responde con un objeto en formato
+JSON que confirma la recepción del estado y repite
+el mensaje enviado.
+
+2. ¿Para qué podría servir en una aplicación comunitaria?
+Podría servir para que los ciudadanos envíen reportes
+de problemas en la comunidad, como baches en las
+calles, fallas de iluminación pública o sugerencias.
+Los usuarios llenan un formulario, los datos se
+envían de manera segura mediante POST al servidor 
+comunitario, y este los registra de inmediato para
+que los administradores los gestionen.
